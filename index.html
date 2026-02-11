@@ -2,40 +2,54 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Online HTML Code Playground</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Main CSS -->
     <link rel="stylesheet" href="styles.css">
-    <!-- CodeMirror CSS for syntax highlighting -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/codemirror.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/theme/dracula.min.css">
+
+    <!-- CodeMirror 5 CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/dracula.min.css">
 </head>
 <body>
-    <h1>Online HTML Code Playground</h1>
-    <p>Enter your HTML, CSS, and JS code below. Click "Run Code" to test it!</p>
-    <div class="editor-container">
-        <div class="panel">
-            <h3>HTML</h3>
-            <textarea id="htmlCode" placeholder="Enter HTML here..."><h1>Hello World!</h1><p>This is a test.</p></textarea>
-        </div>
-        <div class="panel">
-            <h3>CSS</h3>
-            <textarea id="cssCode" placeholder="Enter CSS here...">body { background: lightblue; }</textarea>
-        </div>
-        <div class="panel">
-            <h3>JavaScript</h3>
-            <textarea id="jsCode" placeholder="Enter JS here...">console.log('Hello from JS!');</textarea>
-        </div>
+
+<h1>Online HTML Code Playground</h1>
+<p>Enter your HTML, CSS, and JS code below. Click "Run Code" to test it!</p>
+
+<div class="editor-container">
+    <div class="panel">
+        <h3>HTML</h3>
+        <textarea id="htmlCode"><h1>Hello World!</h1><p>This is a test.</p></textarea>
     </div>
-    <button id="runBtn">Run Code</button>
-    <div class="output">
-        <h3>Preview:</h3>
-        <iframe id="preview" sandbox="allow-scripts allow-same-origin"></iframe>
+
+    <div class="panel">
+        <h3>CSS</h3>
+        <textarea id="cssCode">body { background: lightblue; }</textarea>
     </div>
-    <!-- CodeMirror JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/codemirror.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/mode/htmlmixed/htmlmixed.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/mode/css/css.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/6.0.1/mode/javascript/javascript.min.js"></script>
-    <script src="script.js"></script>
+
+    <div class="panel">
+        <h3>JavaScript</h3>
+        <textarea id="jsCode">console.log('Hello from JS!');</textarea>
+    </div>
+</div>
+
+<button id="runBtn">Run Code</button>
+
+<div class="output">
+    <h3>Preview:</h3>
+    <iframe id="preview"></iframe>
+</div>
+
+<!-- CodeMirror 5 JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/xml/xml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/htmlmixed/htmlmixed.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/css/css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
+
+<!-- Your Script -->
+<script src="script.js"></script>
+
 </body>
 </html>
